@@ -1,0 +1,52 @@
+[project]
+name = "dashai-uncertainty"
+version = "0.1.0"
+description = "Adds calibration and conformal prediction reports plus Brier score and expected calibration error metrics to DashAI."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "DashAI team" },
+  { email = "dashaisoftware@gmail.com" },
+]
+keywords = ["DashAI", "Metric"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Plugins",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "dashAI>=0.11.0",
+    "crepes>=0.9.1",
+    "numpy",
+    "plotly",
+    "scikit-learn",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.entry-points.'dashai.plugins']
+BrierScore = "dashai_uncertainty.calibration_metrics:BrierScore"
+ExpectedCalibrationError = "dashai_uncertainty.calibration_metrics:ExpectedCalibrationError"
+CalibrationCurve = "dashai_uncertainty.calibration_curve:CalibrationCurve"
+ConformalPredictionSets = "dashai_uncertainty.conformal_reports:ConformalPredictionSets"
+ConformalIntervals = "dashai_uncertainty.conformal_reports:ConformalIntervals"
+
+[project.urls]
+Homepage = "https://github.com/DashAISoftware/dashai-uncertainty"
+Issues = "https://github.com/DashAISoftware/dashai-uncertainty/issues"
+DashAI = "https://github.com/DashAISoftware/DashAI"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
