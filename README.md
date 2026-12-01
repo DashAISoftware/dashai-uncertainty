@@ -108,41 +108,52 @@ The BibTeX entries are copied from the source named for each one; dashes and quo
 @article{Angelopoulos_2023, title={Conformal Prediction: A Gentle Introduction}, volume={16}, ISSN={1935-8245}, url={http://dx.doi.org/10.1561/2200000101}, DOI={10.1561/2200000101}, number={4}, journal={Foundations and Trends{\textregistered} in Machine Learning}, publisher={Emerald}, author={Angelopoulos, Anastasios N. and Bates, Stephen}, year={2023}, month=Mar, pages={494--591} }
 ```
 
-10. Henrik Boström. Conformal Prediction in Python with crepes. In Proceedings of the 13th Symposium on Conformal and Probabilistic Prediction with Applications, PMLR volume 230, pages 236 to 249, 2024. Also: crepes: a Python Package for Generating Conformal Regressors and Predictive Systems. In Proceedings of the 11th Symposium on Conformal and Probabilistic Prediction with Applications, PMLR volume 179, pages 24 to 41, 2022. Code: [github.com/henrikbostrom/crepes](https://github.com/henrikbostrom/crepes). The library behind both conformal reports. BibTeX from the crepes README.
+10. Henrik Boström. Conformal Prediction in Python with crepes. In Proceedings of the Thirteenth Symposium on Conformal and Probabilistic Prediction with Applications, PMLR volume 230, pages 236 to 249, 2024. [PMLR](https://proceedings.mlr.press/v230/bostrom24a.html). Also: crepes: a Python Package for Generating Conformal Regressors and Predictive Systems. In Proceedings of the Eleventh Symposium on Conformal and Probabilistic Prediction with Applications, PMLR volume 179, pages 24 to 41, 2022. [PMLR](https://proceedings.mlr.press/v179/bostrom22a.html). Code: [github.com/henrikbostrom/crepes](https://github.com/henrikbostrom/crepes). The library behind both conformal reports. BibTeX from the PMLR pages, without their abstracts.
 
 ```bibtex
-@inproceedings{bostrom2024,
-  title={Conformal Prediction in Python with crepes},
-  author={Bostr{\"o}m, Henrik},
-  booktitle={Proc. of the 13th Symposium on Conformal and Probabilistic Prediction with Applications},
-  pages={236--249},
-  year={2024},
-  organization={PMLR}
+@InProceedings{pmlr-v230-bostrom24a,
+  title = 	 {Conformal Prediction in Python with crepes},
+  author =       {Bostr\"{o}m, Henrik},
+  booktitle = 	 {Proceedings of the Thirteenth Symposium on Conformal and Probabilistic Prediction with Applications},
+  pages = 	 {236--249},
+  year = 	 {2024},
+  editor = 	 {Vantini, Simone and Fontana, Matteo and Solari, Aldo and Boström, Henrik and Carlsson, Lars},
+  volume = 	 {230},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {09--11 Sep},
+  publisher =    {PMLR},
+  pdf = 	 {https://raw.githubusercontent.com/mlresearch/v230/main/assets/bostrom24a/bostrom24a.pdf},
+  url = 	 {https://proceedings.mlr.press/v230/bostrom24a.html}
 }
 
-@inproceedings{bostrom2022,
-  title={crepes: a Python Package for Generating Conformal Regressors and Predictive Systems},
-  author={Bostr{\"o}m, Henrik},
-  booktitle={Proc. of the 11th Symposium on Conformal and Probabilistic Prediction with Applications},
-  pages={24--41},
-  year={2022},
-  organization={PMLR}
+@InProceedings{pmlr-v179-bostrom22a,
+  title = 	 {crepes: a Python Package for Generating Conformal Regressors and Predictive Systems},
+  author =       {Bostr\"{o}m, Henrik},
+  booktitle = 	 {Proceedings of the Eleventh Symposium on Conformal and Probabilistic Prediction with Applications},
+  pages = 	 {24--41},
+  year = 	 {2022},
+  editor = 	 {Johansson, Ulf and Boström, Henrik and An Nguyen, Khuong and Luo, Zhiyuan and Carlsson, Lars},
+  volume = 	 {179},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {24--26 Aug},
+  publisher =    {PMLR},
+  pdf = 	 {https://proceedings.mlr.press/v179/bostrom22a/bostrom22a.pdf},
+  url = 	 {https://proceedings.mlr.press/v179/bostrom22a.html}
 }
 ```
 
-11. Fabian Pedregosa et al. Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research 12, pages 2825 to 2830, 2011. [JMLR](https://jmlr.org/papers/v12/pedregosa11a.html). `calibration_curve`, which bins the reliability diagram. BibTeX from the scikit-learn website.
+11. Fabian Pedregosa, Gaël Varoquaux, Alexandre Gramfort and others. Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research 12(85), pages 2825 to 2830, 2011. [JMLR](https://jmlr.org/papers/v12/pedregosa11a.html). `calibration_curve`, which bins the reliability diagram. BibTeX from the JMLR page.
 
 ```bibtex
-@article{scikit-learn,
-  title={Scikit-learn: Machine Learning in {P}ython},
-  author={Pedregosa, F. and Varoquaux, G. and Gramfort, A. and Michel, V.
-          and Thirion, B. and Grisel, O. and Blondel, M. and Prettenhofer, P.
-          and Weiss, R. and Dubourg, V. and Vanderplas, J. and Passos, A. and
-          Cournapeau, D. and Brucher, M. and Perrot, M. and Duchesnay, E.},
-  journal={Journal of Machine Learning Research},
-  volume={12},
-  pages={2825--2830},
-  year={2011}
+@article{JMLR:v12:pedregosa11a,
+  author  = {Fabian Pedregosa and Ga{{\"e}}l Varoquaux and Alexandre Gramfort and Vincent Michel and Bertrand Thirion and Olivier Grisel and Mathieu Blondel and Peter Prettenhofer and Ron Weiss and Vincent Dubourg and Jake Vanderplas and Alexandre Passos and David Cournapeau and Matthieu Brucher and Matthieu Perrot and {{\'E}}douard Duchesnay},
+  title   = {Scikit-learn: Machine Learning in Python},
+  journal = {Journal of Machine Learning Research},
+  year    = {2011},
+  volume  = {12},
+  number  = {85},
+  pages   = {2825--2830},
+  url     = {http://jmlr.org/papers/v12/pedregosa11a.html}
 }
 ```
 
